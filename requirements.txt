@@ -1,0 +1,27 @@
+# FastAPI and web server
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# LangChain and document processing
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-core>=0.1.0
+pypdf>=3.17.0
+
+# Vector database
+chromadb>=0.4.20
+
+# Google Gemini API
+google-generativeai>=0.3.2
+
+# Additional dependencies
+pydantic>=2.5.0
+python-dotenv>=1.0.0
+
+# Required for Python 3.13 compatibility
+setuptools>=69.0.0
+
+# Optional: for better performance and additional features
+numpy>=1.24.3
+typing-extensions>=4.8.0
